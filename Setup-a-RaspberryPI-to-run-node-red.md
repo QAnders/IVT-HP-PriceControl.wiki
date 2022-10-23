@@ -109,4 +109,65 @@ Now is a good time to restart your Pi to make sure the node-red starts a new aft
 
 ## Importing the flow
 
+Go to the `Code` section and copy the script:
+![image](https://user-images.githubusercontent.com/12028885/197394359-03171a42-8c05-4003-b11b-7892128469ff.png)
+
+In the node-red GUI, chose "import" from the main menu:
+![image](https://user-images.githubusercontent.com/12028885/197394403-b7c9f4fa-1490-472d-affc-dc73c9171c23.png)
+
+Then paste the flow code (JSON) into the textbox and hit Import:
+![image](https://user-images.githubusercontent.com/12028885/197394445-bf818f1f-2947-49a9-954b-7d26aa347d82.png)
+
+You'll notice a few errors (but don't worry, we'll remedy these!):
+![image](https://user-images.githubusercontent.com/12028885/197394603-300fd0c1-437e-472c-8cad-87ffe2a49f9b.png)
+
+(Depending on if you have added some nodes or payed around your errors might vary!)
+
+If you have "touched" the original Flow (Flow 1) it will import into Flow 2, if so, you can delete Flow 1 if you like, open Flow 1, then from the main menu, select "Flows -> Delete" and it'll be removed. From the same menu you can select to rename the flow with with HT-Control to, e.g. `HT-Control`.
+
+Now we need to import some of the missing Nodes, again, from the Main menu, chose "Manage Palette" and then the "Install" tab:
+![image](https://user-images.githubusercontent.com/12028885/197394815-29821996-cceb-4624-9cd7-322861e9d71c.png)
+
+In the search, start typing the names of the missing nodes, e.g. if you chose "Advanced", `sensor-ds18b20`, then hit Install:
+![image](https://user-images.githubusercontent.com/12028885/197394926-661d05b1-3615-4314-b8fc-ee790e65d32a.png)
+
+(And Install again in the "Warning" box).
+
+Repeat the INstall for:
+- node-red-dashboard
+- node-red-contrib-ui-led
+
+You'll notice the blue dot on the nodes:
+![image](https://user-images.githubusercontent.com/12028885/197395082-1d5529e1-8b9f-48b5-b861-7d0cfb83585e.png)
+
+This indicates it's a new (or changed) node and it has not yet been deployed (more on that soon).
+
+The nodes with a warning triangle on them we need to address:
+![image](https://user-images.githubusercontent.com/12028885/197395135-e8a4b830-be2e-494c-9bce-539615cbcf0a.png)
+
+These are Dashboard nodes and we have to set the groups to them. Double click on one of them and then the "Edit" pen:
+![image](https://user-images.githubusercontent.com/12028885/197395219-65f698a4-5b2f-44e7-ae54-d1e7ff879e63.png)
+
+In the next window, hit the "Edit" pen again:
+![image](https://user-images.githubusercontent.com/12028885/197395246-c3b3552d-50cd-48e5-b107-406acfab511c.png)
+
+Now hit [Update] all the way back, and finally [Done], continue by double-clicking the next UI node with the triangle on it and do the same.
+Or, you can use the "Config" view to update the same:
+![image](https://user-images.githubusercontent.com/12028885/197395401-f94d7604-db11-46d3-810a-0a7c50617a95.png)
+
+Same there, open the "Edit" pen and Update.
+
+After you have created all the Groups and the Dashboard you can hit the "Deploy" button. You shouldn't get any warnings, but if you do, check the "Config" to figure out what and try to fix 'em.
+
+Now you can open a new Tab in Firefox and hit the URL `http://localhost:1880/ui`:
+![image](https://user-images.githubusercontent.com/12028885/197395638-d6028b4a-9826-42d2-9f1a-5de19585bf4c.png)
+
+
+### Set ENTSOE variable
+
+We need to update the node-red config a bit with the Security key for the ENTSOE API.
+
+
+
+
 
