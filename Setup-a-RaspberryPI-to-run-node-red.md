@@ -61,6 +61,8 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 Answer "yes" to the questions...
 ![image](https://user-images.githubusercontent.com/12028885/197392688-e17d8062-24be-408f-af9a-feb2b5b5316d.png)
 
+### Setup as Service
+
 Node-red installs as a Service by default but we want node-red to run when the Pi is turned on, or re-booted, and we can enable the service to autostart by running the command:
 
 `sudo systemctl enable nodered.service`
@@ -68,6 +70,8 @@ Node-red installs as a Service by default but we want node-red to run when the P
 To disable the service (if you want to remove it), run the command:
 
 `sudo systemctl disable nodered.service`
+
+### Security/Password
 
 I strongly recommend to follow the guide here, https://nodered.org/docs/user-guide/runtime/securing-node-red, to setup HTTPS and securing the HTTP nodes. However, if you are only going to use the Pi in your own home network it's not really that important... If you setup HTTPS, also enable it to run `Let’s Encrypt` which automatically (and securely) keeps your certificates up to date (Guide: https://pimylifeup.com/raspberry-pi-ssl-lets-encrypt/).
 
