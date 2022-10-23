@@ -73,7 +73,10 @@ I strongly recommend to follow the guide here, https://nodered.org/docs/user-gui
 
 You should setup a password for node-red though!
 
-Before we can edit the password we must start node-red first so that it creates the `settings`file for us, execute: `node-red-start`
+Before we can edit the password we must start node-red first so that it creates the `settings`file for us, execute: 
+
+`node-red-start`
+
 ![image](https://user-images.githubusercontent.com/12028885/197393092-0bce09fb-3530-45b5-9ddc-2efdb046a4a8.png)
 
 Once it has started hit [CTRL+C] to stop it and then execute `vi ~/.node-red/settings.js`
