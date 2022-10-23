@@ -51,6 +51,7 @@ Give the `sudo` password and you'll have Firefox in the "Internet" menu to start
 node-red comes preinstalled in Raspian but we want to upgrade it a bit and set it to auto-start at startup, and enable a password!
 
 Start by checking your `node` version, in the terminal: `node -v`
+
 Anything above `12` is fine, but `16` is preferred!
 
 Execute the following in the terminal:
@@ -61,9 +62,11 @@ Answer "yes" to the questions...
 ![image](https://user-images.githubusercontent.com/12028885/197392688-e17d8062-24be-408f-af9a-feb2b5b5316d.png)
 
 Node-red installs as a Service by default but we want node-red to run when the Pi is turned on, or re-booted, and we can enable the service to autostart by running the command:
+
 `sudo systemctl enable nodered.service`
 
 To disable the service (if you want to remove it), run the command:
+
 `sudo systemctl disable nodered.service`
 
 I strongly recommend to follow the guide here, https://nodered.org/docs/user-guide/runtime/securing-node-red, to setup HTTPS and securing the HTTP nodes. However, if you are only going to use the Pi in your own home network it's not really that important... If you setup HTTPS, also enable it to run `Let’s Encrypt` which automatically (and securely) keeps your certificates up to date (Guide: https://pimylifeup.com/raspberry-pi-ssl-lets-encrypt/).
@@ -85,6 +88,7 @@ Use the arrow keys to "step" to the first `/` as shown in the picture and then h
 Now to ensure you are in "read mode" hit [Esc] and then hit `:wq` (where colon `:` sets you in "command mode" and `w` is "write/save" and `q` is "quit")
 
 Back in the terminal execute: `node-red admin hash-pw`
+
 It'll ask you for the password and show you the hash for it. Copy the hash to the clipboard (including the dollar sign).
 
 Open `vi` again (you can hit the up-arrow in the terminal to step through the history of commands).
