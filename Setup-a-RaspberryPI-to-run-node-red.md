@@ -167,7 +167,22 @@ Now you can open a new Tab in Firefox and hit the URL `http://localhost:1880/ui`
 
 We need to update the node-red config a bit with the Security key for the ENTSOE API.
 
+To avoid having the API Key in our code we use an "environment variable" and there's a few ways to do that but since we run the instance of node-red as a service I opted for using an "environment" file, execute:
 
+`sudo vi /etc/environment`
+
+(It might be empty and in that case hit `i` (insert) instead of `o`!)
+
+Hit `o` to "open" a new line and then paste your key as this (but replace the X´s of course with your key):
+
+`ENTSOE_SECURITY_TOKEN=xxxxxxx-xxxxx-xxxx-xxxx-xxxxxxxxxx`
+
+Hit [Esc] and then `:wq`.
+
+Now restart the Pi and it should all work!
+
+
+## Setup hardware and relay
 
 
 
