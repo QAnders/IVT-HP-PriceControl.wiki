@@ -184,5 +184,8 @@ Now restart the Pi and it should all work!
 
 ## Setup hardware and relay
 
+The relay board is controlled by the GPOI node called `Relay control` (to the right):
+![image](https://user-images.githubusercontent.com/12028885/197396305-d3fec6ad-0420-4c56-ac34-8d753ea9a22a.png)
 
+Double-click it to open.
 
