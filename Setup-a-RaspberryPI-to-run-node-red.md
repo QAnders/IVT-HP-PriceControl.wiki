@@ -54,7 +54,7 @@ Start by checking your `node` version, in the terminal: `node -v`
 
 Anything above `12` is fine, but `16` is preferred!
 
-Execute the following in the terminal:
+Execute the following in the terminal to update node-red and install node v16 (if you already have v16 or above you can skip the `--node16` flag at teh end):
 ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered) --node16
 ```
