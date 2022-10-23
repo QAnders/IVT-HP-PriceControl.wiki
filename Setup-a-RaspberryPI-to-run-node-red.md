@@ -24,7 +24,9 @@ Connect the monitor using HDMI to the RaspberryPI and the mouse and keyboard (or
 ## Installing
 
 Start by updating your OS, so open a terminal and execute the two update commands:
+
 `sudo apt-get update`
+
 `sudo apt-get upgrade`
 
 ![image](https://user-images.githubusercontent.com/12028885/197392204-c0912309-dcfb-48c3-ac2c-74106d7a5995.png)
