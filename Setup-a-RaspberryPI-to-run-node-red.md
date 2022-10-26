@@ -12,9 +12,11 @@ I have gotten a few questions on how to get the RaspberryPI up and running so I 
 ## Start it
 
 Before we start it we have to get the Raspian OS over to the SD card:
-Step 1: Download and Install Raspberry Pi Imager: https://www.raspberrypi.org/software/
-Step 2: Run Raspberry Pi Imager and Format the SD Card
-Step 3: Burn the Raspberry Pi OS Image to the SD Card
+
+* Step 1: Download and Install Raspberry Pi Imager: https://www.raspberrypi.org/software/
+* Step 2: Run Raspberry Pi Imager and Format the SD Card
+* Step 3: Burn the Raspberry Pi OS Image to the SD Card
+
 Easy as that, but else read the instructions here: https://youtu.be/ntaXWS8Lk34 and check the video https://youtu.be/ntaXWS8Lk34
 
 Insert the SD card into the SD card slot (on the underside, normally, of the RaspberryPI).
