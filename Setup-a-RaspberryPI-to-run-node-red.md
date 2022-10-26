@@ -184,8 +184,14 @@ Now restart the Pi and it should all work!
 
 ## Setup hardware and relay
 
-The relay board is controlled by the GPOI node called `Relay control` (to the right):
+The relay board is controlled by the GPIO node called `Relay control` (to the right):
 ![image](https://user-images.githubusercontent.com/12028885/197396305-d3fec6ad-0420-4c56-ac34-8d753ea9a22a.png)
 
 Double-click it to open.
+![image](https://user-images.githubusercontent.com/12028885/197981859-e84e430e-7436-4ea0-b90d-30f2d4bd742a.png)
+
+I've set the relay board on the GPIO 17 pin (with the number 11 on the physical board). You also need to grab `5V Power`and `Ground` over to the relay board. You can take power and ground from any of the available pins, for example pin 4 for 5V and 9 for Ground.
+Then wired them to `VCC`(power) and `GND` (Ground) as well as to one of the control pins on the relay board.
+
+![image](https://user-images.githubusercontent.com/12028885/197983101-9411acac-3bcd-459c-9205-d5a720f7f8c0.png)
 
